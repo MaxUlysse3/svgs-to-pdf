@@ -10,8 +10,8 @@ if num < 1:
 pdf_list = []
 
 for i in range(num):
-    name_svg = f"converter/score_{i}.svg"
-    name_pdf = f"converter/score_{i}.pdf"
+    name_svg = f"converter/page_{i}.svg"
+    name_pdf = f"converter/page_{i}.pdf"
 
     pdf_list.append(name_pdf)
 
